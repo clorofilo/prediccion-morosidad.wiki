@@ -7,8 +7,11 @@
 - AUC: 0.85
 
 ## Gráficos
-![Matriz de confusión](../blob/main/docs/confusion_matrix.png)
-![Importancia de variables](../blob/main/docs/feature_importance.png)
+![Estructura árbol de decisión](https://github.com/clorofilo/prediccion-morosidad/blob/main/reports/08-decision_tree_structure.jpg)
+![Matrices de confusión](https://github.com/clorofilo/prediccion-morosidad/blob/main/reports/11-matrices_confusion_final.jpg)
+![ROC-AUC](https://github.com/clorofilo/prediccion-morosidad/blob/main/reports/12-curvas_ROC.jpg)
+![F1-score + ROC-AUC](https://github.com/clorofilo/prediccion-morosidad/blob/main/reports/13-comparacion_auc_f1.jpg)
+![Curva Precision-Recall](https://github.com/clorofilo/prediccion-morosidad/blob/main/reports/14-curvas_precision_recall.jpg)
 
 ## Interpretación
 - El modelo identifica correctamente la mayoría de los morosos.
