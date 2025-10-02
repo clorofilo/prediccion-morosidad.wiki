@@ -18,7 +18,7 @@ Puedes acceder directamente a la app a través del siguiente enlace:
 streamlit run streamlit_app/app.py
 ```
 
-![alt](reports/15-app-moroso.jgp)
+![alt](/reports/15-app-moroso.jgp)
 
 ➡️ Siguiente: [Resultados](Resultados)  
 ⬅️ Anterior: [Entrenamiento del modelo](Entrenamiento-del-modelo) | [Home](Home)
