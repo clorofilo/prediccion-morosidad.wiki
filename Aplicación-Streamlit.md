@@ -18,7 +18,7 @@ Puedes acceder directamente a la app a través del siguiente enlace:
 streamlit run streamlit_app/app.py
 ```
 
-![alt](/reports/15-app-moroso.jgp)
+![Captura de la App](https://github.com/clorofilo/prediccion-morosidad/blob/main/reports/15-app-moroso.jpg)
 
 ➡️ Siguiente: [Resultados](Resultados)  
 ⬅️ Anterior: [Entrenamiento del modelo](Entrenamiento-del-modelo) | [Home](Home)
